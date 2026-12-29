@@ -1,0 +1,31 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #111;
+    color: #fff;
+}
+
+.container{
+    display: flex;
+    overflow-x: scroll;
+}
+img{
+    width: 15%;
+    margin: 20px 3px 20px 3px;
+    border-radius: 10px;
+    transition: 120ms;
+    
+}
+
+img:hover{
+    transform: translateY(-10px);
+}
+
+.container::-webkit-scrollbar{
+    display: none;
+}
+
+
