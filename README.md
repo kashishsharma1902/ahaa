@@ -8,6 +8,12 @@ Ahaa is a movie and web series website designed to provide users with a platform
 
 ## ✨ Project Overview
 
+## 📸 Website Preview
+
+### Ahaa – Homepage
+
+![Ahaa Website Preview](ahaa.png)
+
 Ahaa is a web development project built to provide an engaging experience for users interested in movies and web series.
 
 ## 🛠️ Tech Stack
